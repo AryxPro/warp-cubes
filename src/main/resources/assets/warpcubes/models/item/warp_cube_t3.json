@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "warpcubes:item/warp_cube_t3"
+  }
+}
