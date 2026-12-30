@@ -16,7 +16,7 @@ Summon your friends from across the world. Use a Warp Cube, and players nearby o
 - **Safe landing checks**: Searches near the summoner for a spot with a sturdy ground block, two passable blocks above, no lava, water, fire, magma, or powder snow, and inside the world border. If no safe spot is found, the teleport is cancelled and the cube is not consumed.
 - **Instant teleportation with vanilla effects**: Teleports players immediately to the summoner's current safe position with portal particles and enderman teleport sounds at both origin and destination.
 - **Cooldown & replacement**: Creating a new invitation replaces your previous active invitation. Using a cube applies a 5-second cooldown across all tiers.
-- **Localization**: Includes English (`en_us`) and Polish (`pl_pl`) translations.
+- **Localization**: Includes translations for 40+ languages (including English, Polish, German, French, Spanish, Portuguese, Italian, Russian, Ukrainian, Chinese, Japanese, Korean, Arabic, and more).
 
 ## Tiers
 
@@ -66,12 +66,12 @@ The mod must be installed on **both the client and the dedicated server**.
 ./gradlew clean build
 ```
 
-The built JAR will be located at `build/libs/warpcubes-1.0.0.jar`.
+The built JAR will be located at `build/libs/warpcubes-1.1.0.jar`.
 
 ### Client & Server
 
-1. Place `warpcubes-1.0.0.jar` into the `mods/` directory of your Minecraft **client**.
-2. Place `warpcubes-1.0.0.jar` into the `mods/` directory of your NeoForge **dedicated server**.
+1. Place `warpcubes-1.1.0.jar` into the `mods/` directory of your Minecraft **client**.
+2. Place `warpcubes-1.1.0.jar` into the `mods/` directory of your NeoForge **dedicated server**.
 3. Restart both client and server.
 
 ## Configuration
